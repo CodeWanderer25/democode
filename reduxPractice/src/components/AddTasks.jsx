@@ -12,7 +12,7 @@ const AddTasks = () => {
           type="text"
           value={text}
           onChange={(e) => setText(e.target.value)}
-          className="input"
+          className="input "
         />
         <button type="submit">submit</button>
       </form>
